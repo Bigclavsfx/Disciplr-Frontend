@@ -365,7 +365,9 @@ export default function VaultTransactions() {
           }}
         >
           <Text role="body" as="p" style={{ color: "var(--muted)", margin: 0 }}>
-            No transactions found for this vault.
+            {transactions.length === 0
+              ? "No transactions found for this vault."
+              : "No transactions match these filters."}
           </Text>
         </div>
       ) : (
